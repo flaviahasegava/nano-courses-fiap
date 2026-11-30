@@ -1,0 +1,69 @@
+ARQUIVOS
+O que acontece quando tem um programa rodando
+
+Quando um programa está rodando e os dados estão armazenados em variáveis ou em objetos do Python como listas e dicionários, eles ficam na memória RAM do computador
+
+Caso o programa encerre ou o computador não tenha mais energia elétrica, todos os dados são perdidos (os dados sendo temporários não tem problema, dados que só precisam ser usados durante a execução do programa)
+
+Mas caso os dados precisem ser usados futuramente, é usado o BANCO DE DADOS (relacionais, não relacionais, bancos que rodam em um servidor ou localmente)
+
+Usar banco de dados implica em usar mais um sistema, quer dizer que ou vai ter um servidor rodando o banco de dados e vou acessar esse servidor ou vou ter minha própria máquina atuando como um servidor (com esse banco sendo gerenciada por ela mesma). Tudo isso consome recursos e para algumas aplicações não pode ter tantos recursos sendo consumidos
+
+------------------------------------------------------------------
+
+- ARQUIVOS CSV (É um arquivo apenas com textos)
+CSV (Comma-Separated Values / Valores separados por vírgulas)
+É usado o arquivo CSV quando é feito o dump de um banco de dados, ou seja, quando alguém vai no banco de dados, extrai os dados de várias colunas e precisa entregar para alguém. Ao invés de entregar o acesso ao banco de dados, é entregado o arquivo CSV, com os valores separados por vírgulas (Excel abre nativamente como CSV)
+
+Exemplo: 
+Name,Speceis,Homeworld,Affiliation
+Luke Skywalker,Human,Tatooine,Rebel Alliance
+Darth Vader,Human,Tatooine,Galactic Empire
+Leia Organa,Human,Alderaan,Rebel Alliance
+
+
+- ARQUIVOS INI (Arquivo de texto com seções e definições dentro da cada seção)
+É usado quando é preciso gravar configurações de inicialização de algum programa com as definições do usuário (Ex: cor de fundo da tela que o usuário gosta, resolução da janela, linguagem usada e versão do programa que está sendo usada). Como são configurações triviais, não faz sentido usar um banco de dados, estabelecer uma conexão, para então fazer uma consulta e recuperar o que preciso. Tendo esses dados salvos em um arquivo de texto bem estruturado é muito mais rápido para os softwares abrirem o arquivo e carregar as configurações que precisam
+
+Exemplo: 
+[General]
+AppName=MyApp
+Version=1.0.0
+Language=en-Usar
+
+[Display]
+Resolution=1920x1080
+Fullscreen=True
+VSync=False
+
+[Audio]
+MasterVolume=75
+MusicVolume=50
+SFXVolume=80
+Mute=False
+
+[Network]
+ServerIP=192.168.1.1
+Port=8080
+Timeout=30
+
+
+- ARQUIVOS JSON (JavaScript Object Notation)
+É um arquivo de texto simples usado para armazenar e transportar dados estruturados no formato chave e valor, uma estrutura praticamente idêntica aos dicionários e listas do Python
+
+É mais fácil para a comunidade que joga o jogo e cria modificações alterar arquivos desse tipo, do que linha por linha em código fonte
+
+Stardew Valley
+Exemplo:
+{
+  "SheepColor": "White",
+  "CowColow": "Brown",
+  "ChickenColor": "Golden",
+  "EnableRandomColors": "true",
+  "AnimalNamePrefixes": ["Fluffy", "Moo", "Cluck"],
+  "SpecialSettings": {
+    "SheepWoolYield": 2,
+    "CowMilkYield": 5,
+    "ChickenEggYield": 1
+  }
+}
