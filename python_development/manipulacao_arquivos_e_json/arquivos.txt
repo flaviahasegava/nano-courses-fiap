@@ -57,7 +57,7 @@ Stardew Valley
 Exemplo:
 {
   "SheepColor": "White",
-  "CowColow": "Brown",
+  "CowColor": "Brown",
   "ChickenColor": "Golden",
   "EnableRandomColors": "true",
   "AnimalNamePrefixes": ["Fluffy", "Moo", "Cluck"],
