@@ -23,6 +23,7 @@ XML foi criado para computadores conversarem com computadores
 
 ARQUIVO JSON
 Persistir dados em texto e trocar dados entre sistemas
+- Funciona no formato chave e valor (Chave única, um identificador para representar um determinado valor que quer guardar) -> Usado também em DICIONÁRIOS no Python
 - Formato fácil de ler/visualizar para humanos e para sistemas e para quem não trabalha com programação
 - Usa muito menos caracteres que XML, então é possível transitar os dados em JSON com muito mais velocidade e com menos recursos do que um XML
 
