@@ -1,0 +1,31 @@
+MÉTODOS DE ORGANIZAÇÃO
+Padrões de organizações dos arquivos
+Quando um sistema precisa conversar com outro, é preciso criar padrões para que um sistema está falando seja compreendido pelo outro sistema
+
+Por exemplo sistemas de sensores conversarem com os computadores
+
+Para ser feita essa troca de dados entre sensores e computadores é possível usar arquivos de texto. Fazer com que os sensores escrevam um arquivo de texto com os resultados e depois faça o computador ler
+
+----------------------------------------------------------------------------------
+
+PADRÃO XML (Extensible Markup Language — Linguagem de Marcação Extensível)
+É um padrão aberto criado pelo W3C para armazenar, estruturar e transportar dados de forma legível tanto por humanos quanto por sistemas
+
+XML dita como as informações devem ser gravadas em um arquivo de texto
+
+Normalmente usado em documentos fiscais, sistemas corporativos e bancários e configurações e formatos de arquivo
+
+Na maioria das APIs web modernas, o JSON acabou substituindo o XML por ser mais leve e menos verboso, mas o XML continua sendo o padrão principal em ambientes fiscais, financeiros e sistemas que exigem validação formal de estrutura
+
+XML foi criado para computadores conversarem com computadores
+
+----------------------------------------------------------------------------------
+
+ARQUIVO JSON
+Persistir dados em texto e trocar dados entre sistemas
+- Formato fácil de ler/visualizar para humanos e para sistemas e para quem não trabalha com programação
+- Usa muito menos caracteres que XML, então é possível transitar os dados em JSON com muito mais velocidade e com menos recursos do que um XML
+
+JSON é um padrão adotado em APIs REST (Troca com um servidor)
+
+Uma API REST (Representational State Transfer) é uma interface de comunicação entre sistemas que segue um conjunto de regras arquiteturais sobre o protocolo HTTP, permitindo que um cliente (como um site ou aplicativo) acesse e manipule dados de um servidor de forma padronizada. Embora suporte vários formatos, o JSON é o padrão mais adotado para trafegar essas informações por ser leve e fácil de processar
