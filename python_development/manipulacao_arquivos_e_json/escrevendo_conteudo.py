@@ -21,7 +21,7 @@ conteudo = "Há muito tempo atrás em uma galáxia muito, muito distante..."
 
 # Escrevendo o conteúdo da variável conteúdo dentro do arquivo em modo "a" / "a" - append, ou seja, anexar, acrescentar ou juntar
 # Acrescentar um novo texto dentro do arquivo de texto já existente
-arquivo = open("c:\\users\\Flavi\\OneDrive\\Área de Trabalho\\arquivos\\arquivo_texto.txt", "a", encoding="UTF-8")
+arquivo = open("C:\\Users\\Flavi\\OneDrive\\Área de Trabalho\\arquivos\\arquivo_texto.txt", "a", encoding="UTF-8")
 
 arquivo.write("\nTeste novo texto") # "\n" pular uma linha
 
