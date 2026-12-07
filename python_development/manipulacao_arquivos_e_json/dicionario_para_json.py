@@ -1,4 +1,4 @@
-# DICIONÁRIO PARA JSON
+# TRANSFORMAR O DICIONÁRIO PARA ARQUIVO JSON
 
 # COMO PEGAR O CONTEÚDO QUE ESTÁ EM UM OBJETO DO PYTHON E COLOCAR EM UM ARQUIVO DE TEXTO JÁ NO FORMATO JSON
 
@@ -25,6 +25,12 @@ conteudo_string = json.dumps(contatos, indent=4, ensure_ascii=False) # Método "
 
 # indent=4 -> da 4 espaços em branco antes de iniciar uma nova linha (Identação)
 # ensure_ascii=False -> "ascii" é um padrão de representação de caracteres para o computador / "False" significa que os acentos não sejam convertidos pelo tipo de representação ASCII
+
+
+# O QUE ACONTECE SEM O USO DO DUMPS
+# Sem o json.dumps(), os dados continuam sendo um dicionário (ou lista) nativo do Python em vez de uma string no formato JSON válido. Isso impede a gravação direta em arquivos e quebra a comunicação com APIs ou outros sistemas
+
+
 
 # Criando um arquivo
 arquivo = open("C:\\users\\Flavi\\OneDrive\\Área de Trabalho\\arquivos\\agenda.json", "w", encoding="UTF-8")
